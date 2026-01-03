@@ -1,0 +1,19 @@
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar configuración sensible (CADA ENTORNO TIENE EL SUYO)
+wp-config.php
+.htaccess
+
+# Ignorar subidas multimedia (Pesan mucho)
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Ignorar backups y logs
+*.log
+*.sql
+*.zip
+*.gz
+node_modules/
